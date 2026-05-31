@@ -4,8 +4,9 @@
 Connect PCs using switches .
 
 ## Devices Used
-- 2 Switches
-- 6 PCs
+- 1 switch
+- 3PC's
+
 
 
 ## IP Addressing
